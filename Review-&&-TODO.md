@@ -1,3 +1,10 @@
+| issue |version | priority |
+| ------ | ---- | -------- |
+|    需要修复的问题    |      |    P0      |
+|   wallet     |      |     P1     |
+|    合约抽象    |      |     P2     |
+
+
 
 ### 一。需要修复的问题，（即为使用更顺畅和平滑）：【P0】
 
@@ -21,7 +28,11 @@
 
 ## 二。核心功能实现文档【TODO】
 
-### a.基于airifact:合约抽象Contract abstraction【P0】
+### a.truffle 和 conflux-chain wallet 的融合【P1】
+
+   Conffle  account 现在产生的助记词，没法在我们现在的钱包中使用，因为我们的钱包现在不支持助记词导入，需要做matemask的之类的功能。钱包也需要支持链接各种RPC。
+
+### b.基于airifact:合约抽象Contract abstraction【P2】
 
 主要功能是对已经发布的合约进行实现连接，实例化封装。主要封装合约ABI和合约地址来实例化已经发布的合约。
 
@@ -38,14 +49,12 @@ artifact_type 可以是：
 ​            tests/artifact_name.js.
 
 
-### b.调试Debug(逐步执行每个操作并重播replay)【P3】
+### c.调试Debug(逐步执行每个操作并重播replay)【P3】
 
 1.truffle debug <transaction_hash>  单步调试
 
 2.truffle networks  显示每个网络上已经部署合约的地址
 
-### c.truffle watch  监视系统对更改进行自动重新构建（rebuild）项目【P4】
+### d.truffle watch  监视系统对更改进行自动重新构建（rebuild）项目【P4】
 
-### d.truffle 和 conflux-chain wallet 的融合【P1】
-
-   Conffle  account 现在产生的助记词，没法在我们现在的钱包中使用，因为我们的钱包现在不支持助记词导入，需要做matemask的之类的功能。钱包也需要支持链接各种RPC。
+### 
