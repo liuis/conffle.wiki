@@ -3,6 +3,7 @@
 |    需要修复的问题    |      |    P0      |
 |   wallet     |      |     P1     |
 |    合约抽象    |      |     P2     |
+| 合约测试框架 | | P3 |
 
 
 
@@ -48,13 +49,15 @@ artifact_type 可以是：
 ​			migrations/####_artifact_name.js 
 ​            tests/artifact_name.js.
 
+### c.增加合约的测试框架【P3】
 
-### c.调试Debug(逐步执行每个操作并重播replay)【P3】
+
+### d.调试Debug(逐步执行每个操作并重播replay)【P4】
 
 1.truffle debug <transaction_hash>  单步调试
 
 2.truffle networks  显示每个网络上已经部署合约的地址
 
-### d.truffle watch  监视系统对更改进行自动重新构建（rebuild）项目【P4】
+### e.truffle watch  监视系统对更改进行自动重新构建（rebuild）项目【P5】
 
 ### 
